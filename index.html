@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="start-screen" class="screen">
+      <div class="screen-card">
+        <h1>JavaScript Quiz</h1>
+        <p class="muted">Test your knowledge. Enter your name to begin.</p>
+        <div class="field">
+          <label for="player-name">Your name</label>
+          <input id="player-name" type="text" placeholder="Jane Doe" />
+        </div>
+        <div class="field">
+          <label for="category-select">Category</label>
+          <select id="category-select">
+            <option value="all">All</option>
+            <option value="grammar">Grammar</option>
+            <option value="vocab">Vocabulary</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="difficulty-select">Difficulty</label>
+          <select id="difficulty-select">
+            <option value="all">All</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Question range (1-based)</label>
+          <div style="display: flex; gap: 8px">
+            <input id="range-from" type="number" min="1" placeholder="From" />
+            <input id="range-to" type="number" min="1" placeholder="To" />
+          </div>
+        </div>
+        <div class="field">
+          <label
+            for="randomize-toggle"
+            style="display: flex; align-items: center; gap: 8px"
+          >
+            <input id="randomize-toggle" type="checkbox" checked /> Randomize
+            order
+          </label>
+        </div>
+        <div class="actions">
+          <button id="start-btn">Start Quiz</button>
+          <button id="open-leaderboard-btn" class="secondary">
+            Leaderboard
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="quiz-container" style="display: none">
+      <h1>JavaScript Quiz</h1>
+      <div id="quiz-box">
+        <p id="question"></p>
+        <div id="options"></div>
+        <div id="drop-zone" aria-label="Answer drop zone">Drag answer here</div>
+      </div>
+      <div class="controls">
+        <button id="next-btn">Next</button>
+        <div class="lifelines">
+          <button id="lifeline-5050" class="secondary">50/50</button>
+          <button id="lifeline-skip" class="secondary">Skip</button>
+        </div>
+        <button id="show-leaderboard">Leaderboard</button>
+      </div>
+      <p id="timer">Time left: <span id="time">60</span>s</p>
+      <p id="status"></p>
+      <p id="score"></p>
+      <div id="explanation" class="muted"></div>
+      <div id="rating"></div>
+      <button id="restart-btn" style="display: none">Restart</button>
+    </div>
+
+    <div
+      id="leaderboard-modal"
+      class="modal"
+      aria-hidden="true"
+      style="display: none"
+    >
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>Leaderboard</h2>
+          <button id="close-leaderboard" class="icon-btn" aria-label="Close">
+            ✕
+          </button>
+        </div>
+        <div id="top-achievers" class="top-achievers"></div>
+        <table class="leaderboard-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Score</th>
+              <th>Date</th>
+              <th>Time</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboard-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

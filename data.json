@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Which sentence is correct?",
+    "options": [
+      "He go to school every day.",
+      "He goes to school every day.",
+      "He going to school every day.",
+      "He gone to school every day."
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What is the past tense of 'eat'?",
+    "options": ["Eated", "Ate", "Eats", "Eating"],
+    "answer": 1
+  },
+  {
+    "question": "Choose the synonym of 'happy':",
+    "options": ["Sad", "Joyful", "Angry", "Tired"],
+    "answer": 1
+  },
+  {
+    "question": "Fill in the blank: She ____ reading a book right now.",
+    "options": ["is", "are", "am", "be"],
+    "answer": 0
+  },
+  {
+    "question": "Which word is an adjective?",
+    "options": ["Quickly", "Happiness", "Beautiful", "Run"],
+    "answer": 2
+  },
+  {
+    "question": "What is the plural form of 'child'?",
+    "options": ["Childs", "Childes", "Children", "Childrens"],
+    "answer": 2
+  },
+  {
+    "question": "Which sentence is in the future tense?",
+    "options": [
+      "She is cooking dinner.",
+      "She cooked dinner yesterday.",
+      "She will cook dinner tomorrow.",
+      "She cooks dinner every day."
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Choose the correct article: I saw ____ elephant in the zoo.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": 1
+  },
+  {
+    "question": "Which one is NOT a preposition?",
+    "options": ["on", "in", "under", "fast"],
+    "answer": 3
+  },
+  {
+    "question": "What is the opposite of 'difficult'?",
+    "options": ["Easy", "Hard", "Strong", "Big"],
+    "answer": 0
+  }
+]
